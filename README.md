@@ -12,7 +12,7 @@
 ### 🧩 About Me
 - 🌍 Based in **Turkey**
 - 🧠 Focused on **System Administration, Network Security, and Virtualization**
-- 💼 Currently building VPN, RRAS, and AD DS automation setups under **Datahome**
+- 💼 Currently building VPN, and AD DS automation setups under 
 - ⚙️ I’m improving my skills on **automation, monitoring, and infrastructure documentation**
 - ☕ I believe every clean network starts with good topology diagrams and labeled cables 😄
 
