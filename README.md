@@ -52,7 +52,6 @@
 |-------------|----------------|
 | [**WireGuard VPN Setup**](https://github.com/kadirakyilmaz/wireguard-vcenter-vpn-setup) | vCenter üzerinde LAN/WAN segmentli WireGuard VPN yapısı (wg-easy + NAT + Ubuntu gateway) |
 | [**Windows Server Template Builder**](https://github.com/kadirakyilmaz/windows-server-template) | Sysprep, trial reset, AD join ve SID yenileme için hazır template script’leri |
-| [**Datahome Infra Docs**](https://github.com/kadirakyilmaz/datahome-infra) | Datacenter envanteri, cihaz bilgileri, network diyagramları ve IP planları |
 
 ---
 
