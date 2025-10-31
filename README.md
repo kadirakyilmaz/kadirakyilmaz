@@ -1,4 +1,4 @@
-<h1 align="center">👋 Hey, I'm Kadir Akyilmaz</h1>
+<h1 align="center"> Kadir Akyilmaz</h1>
 
 <h3 align="center">🖥️ System & Network Engineer | Datacenter & Virtualization Enthusiast</h3>
 
